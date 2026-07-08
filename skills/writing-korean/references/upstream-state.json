@@ -1,17 +1,38 @@
 {
-  "tracked_at": "2026-07-08T00:00:00+09:00",
+  "tracked_at": "2026-07-08T10:30:56+09:00",
+  "update_policy": {
+    "automation": "writing-korean-upstream-sync",
+    "schedule": "weekly Sunday 04:00 Asia/Seoul",
+    "script": "scripts/upstream_sync.py",
+    "auto_applies": [
+      "upstream head tracking",
+      "compare links",
+      "update history"
+    ],
+    "review_required_for": [
+      "new writing rules",
+      "new preservation rules",
+      "punctuation policy changes",
+      "entry-point skill structure changes",
+      "content from sources without clear license terms"
+    ]
+  },
   "repos": [
     {
       "name": "im-not-strange-ai",
       "url": "https://github.com/itssosunny/im-not-strange-ai.git",
       "branch": "main",
-      "last_seen_head": "a087199732ba01cc66fd81b90bb27ba9038de2f7"
+      "last_seen_head": "a087199732ba01cc66fd81b90bb27ba9038de2f7",
+      "last_reviewed_at": "2026-07-08T10:30:56+09:00",
+      "last_compare_url": null
     },
     {
       "name": "im-not-ai",
       "url": "https://github.com/epoko77-ai/im-not-ai.git",
       "branch": "main",
-      "last_seen_head": "14aeb52d13e737beb4e999cb7cb92275d0969689"
+      "last_seen_head": "14aeb52d13e737beb4e999cb7cb92275d0969689",
+      "last_reviewed_at": "2026-07-08T10:30:56+09:00",
+      "last_compare_url": null
     }
   ]
 }

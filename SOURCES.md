@@ -11,6 +11,18 @@
 
 현재 추적 상태는 [`skills/writing-korean/references/upstream-state.json`](skills/writing-korean/references/upstream-state.json)에 저장되어 있습니다.
 
+## Update Tracking
+
+원본 repo 변경은 `scripts/upstream_sync.py`로 확인합니다.
+
+- 상태 파일: [`skills/writing-korean/references/upstream-state.json`](skills/writing-korean/references/upstream-state.json)
+- 변경 기록: [`UPSTREAM_UPDATES.md`](UPSTREAM_UPDATES.md)
+- 반복 실행: Codex automation `writing-korean-upstream-sync`, 매주 일요일 04:00 Asia/Seoul
+- 자동 반영 범위: 원본 head, compare 링크, 검토 기록, 추적 상태
+- 검토 후 반영 범위: 새 문체 규칙, 보존 규칙, 문장부호 규칙, Entry-point Skill 구조 변경
+
+자동화는 원본 파일을 통째로 복사하지 않습니다. `itssosunny/im-not-strange-ai`는 GitHub API 기준 라이선스가 명확하지 않고, `writing-korean`은 작은 한국어 작성 스킬로 범위를 줄였기 때문입니다.
+
 ## Cover Image
 
 커버 이미지는 Codex의 `$imagegen` 기반 이미지 생성으로 만들었습니다.
