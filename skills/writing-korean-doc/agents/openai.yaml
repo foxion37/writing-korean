@@ -1,0 +1,4 @@
+interface:
+  display_name: "Writing Korean Doc"
+  short_description: "문서 본문을 구조 보존 원칙으로 자연스럽게 다듬습니다"
+  default_prompt: "Use $writing-korean-doc to polish Korean documentation while preserving code and paths."

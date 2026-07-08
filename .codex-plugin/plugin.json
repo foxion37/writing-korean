@@ -1,0 +1,37 @@
+{
+  "name": "writing-korean",
+  "version": "0.1.0",
+  "description": "Korean writing and polishing skills for natural user-facing prose, reports, docs, and revision passes.",
+  "author": {
+    "name": "foxion37",
+    "url": "https://github.com/foxion37"
+  },
+  "homepage": "https://github.com/foxion37/writing-korean",
+  "repository": "https://github.com/foxion37/writing-korean",
+  "license": "MIT",
+  "keywords": [
+    "korean",
+    "writing",
+    "prose",
+    "skill",
+    "codex"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Writing Korean",
+    "shortDescription": "한국어 문장 작성과 윤문을 지원합니다.",
+    "longDescription": "한국어 초안 작성, 사용자 보고, 문서 본문, 재윤문을 위한 스킬 묶음입니다. 의미와 사실을 보존하면서 번역투, 피동 남용, 과한 접속사, 어색한 문장부호를 줄입니다.",
+    "developerName": "foxion37",
+    "category": "Productivity",
+    "capabilities": [
+      "Write"
+    ],
+    "websiteURL": "https://github.com/foxion37/writing-korean",
+    "defaultPrompt": [
+      "Use $writing-korean to polish this Korean draft.",
+      "Use $writing-korean-report to polish this final report.",
+      "Use $writing-korean-doc to polish this Korean documentation."
+    ],
+    "brandColor": "#223047"
+  }
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Writing Korean"
+  short_description: "한국어 초안 작성과 문장 윤문을 안전하게 지원합니다"
+  default_prompt: "Use $writing-korean to polish this Korean draft while preserving facts."

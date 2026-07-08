@@ -1,0 +1,26 @@
+{
+  "name": "writing-korean",
+  "owner": {
+    "name": "foxion37"
+  },
+  "metadata": {
+    "description": "한국어 작성, 보고, 문서 윤문을 위한 스킬 묶음입니다.",
+    "version": "0.1.0",
+    "pluginRoot": "."
+  },
+  "plugins": [
+    {
+      "name": "writing-korean",
+      "source": "./",
+      "description": "의미와 사실을 보존하면서 한국어 문장을 자연스럽게 다듬는 Entry-point Skill 묶음입니다.",
+      "version": "0.1.0",
+      "keywords": [
+        "korean",
+        "writing",
+        "polishing",
+        "윤문",
+        "보고"
+      ]
+    }
+  ]
+}

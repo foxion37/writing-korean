@@ -1,0 +1,4 @@
+interface:
+  display_name: "Writing Korean Report"
+  short_description: "사용자 보고와 자동화 요약 문장을 자연스럽게 다듬습니다"
+  default_prompt: "Use $writing-korean-report to polish this final user-facing report."

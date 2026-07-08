@@ -1,0 +1,22 @@
+{
+  "name": "writing-korean",
+  "version": "0.1.0",
+  "description": "한국어 작성, 보고, 문서 윤문을 위한 Entry-point Skill 묶음입니다.",
+  "author": {
+    "name": "foxion37",
+    "url": "https://github.com/foxion37"
+  },
+  "homepage": "https://github.com/foxion37/writing-korean",
+  "repository": "https://github.com/foxion37/writing-korean",
+  "license": "MIT",
+  "keywords": [
+    "korean",
+    "writing",
+    "polishing",
+    "skill",
+    "codex"
+  ],
+  "skills": [
+    "./skills/"
+  ]
+}

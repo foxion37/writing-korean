@@ -1,0 +1,4 @@
+interface:
+  display_name: "Writing Korean Redo"
+  short_description: "이전 한국어 윤문 결과를 피드백에 맞춰 다시 조정합니다"
+  default_prompt: "Use $writing-korean-redo to revise the previous Korean polishing result with this feedback."
