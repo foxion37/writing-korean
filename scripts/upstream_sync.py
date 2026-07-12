@@ -11,6 +11,7 @@ from urllib.parse import urlparse
 
 
 KST = dt.timezone(dt.timedelta(hours=9), name="Asia/Seoul")
+EXPECTED_ORIGIN = "https://github.com/foxion37/writing-korean.git"
 
 
 def repo_root() -> Path:
@@ -125,6 +126,18 @@ def validate(state_path: Path) -> None:
     subprocess.run(["git", "diff", "--check"], cwd=str(ROOT), check=True)
 
 
+def validate_push_target() -> None:
+    branch = run(["git", "branch", "--show-current"])
+    if branch != "main":
+        raise RuntimeError(f"Refusing to push from {branch or 'detached HEAD'}, expected main")
+    origin = run(["git", "remote", "get-url", "origin"])
+    if origin != EXPECTED_ORIGIN:
+        raise RuntimeError(f"Refusing to push to unexpected origin: {origin}")
+    push_urls = run(["git", "remote", "get-url", "--push", "--all", "origin"]).splitlines()
+    if push_urls != [EXPECTED_ORIGIN]:
+        raise RuntimeError(f"Refusing to push to unexpected URL(s): {', '.join(push_urls) or 'none'}")
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description="Track upstream reference repos for writing-korean.")
     parser.add_argument("--state", type=Path, default=DEFAULT_STATE)
@@ -180,7 +193,12 @@ def main() -> int:
         subprocess.run(["git", "diff", "--cached", "--check"], cwd=str(ROOT), check=True)
         subprocess.run(["git", "commit", "-m", "Update upstream tracking"], cwd=str(ROOT), check=True)
         if args.push:
-            subprocess.run(["git", "-c", "credential.helper=!gh auth git-credential", "push"], cwd=str(ROOT), check=True)
+            validate_push_target()
+            subprocess.run(
+                ["git", "-c", "credential.helper=!gh auth git-credential", "push", "origin", "main"],
+                cwd=str(ROOT),
+                check=True,
+            )
 
     for change in changes:
         print(f"기록 완료 {change['name']}: {change['old']} -> {change['new']}")
